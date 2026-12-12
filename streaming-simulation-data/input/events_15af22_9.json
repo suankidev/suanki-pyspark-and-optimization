@@ -1,0 +1,5 @@
+{"event_id": "event_15af22_9_5091", "user_id": "user_4", "product": "laptop", "amount": 178.26, "event_time": "2026-12-12T17:47:02.024490+05:30"}
+{"event_id": "event_15af22_9_8985", "user_id": "user_4", "product": "headphones", "amount": 392.54, "event_time": "2026-12-12T17:47:02.024525+05:30"}
+{"event_id": "event_15af22_9_9394", "user_id": "user_2", "product": "mouse", "amount": 52.98, "event_time": "2026-12-12T17:47:02.024543+05:30"}
+{"event_id": "event_15af22_9_2109", "user_id": "user_4", "product": "monitor", "amount": 137.55, "event_time": "2026-12-12T17:47:02.024559+05:30"}
+{"event_id": "event_15af22_9_6371", "user_id": "user_4", "product": "keyboard", "amount": 46.95, "event_time": "2026-12-12T17:47:02.024573+05:30"}
