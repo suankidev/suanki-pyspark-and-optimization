@@ -356,3 +356,4 @@ data/tmp/docker-desktop.deb
 /docker-desktop.deb
 streaming-simulation-data/
 helper_01_data/
+output/
